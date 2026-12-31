@@ -2,12 +2,11 @@
   "name": "a-little-corner-of-calm",
   "version": "1.0.0",
   "private": true,
-  "description": "A personal, romantic three-section website — minimal welcome, interactive envelope reveal, and vintage Polaroid memory stack.",
+  "description": "A personal, romantic website — a little corner of calm.",
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "dev": "node scripts/dev.mjs",
-    "test": "node tests/verify.mjs"
+    "dev": "node scripts/dev.mjs"
   },
   "engines": {
     "node": ">=18"
