@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#fdf4f7"/>
+      <stop offset="60%" stop-color="#fbe4ea"/>
+      <stop offset="100%" stop-color="#f3d2dc"/>
+    </radialGradient>
+    <filter id="paper" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.045"/>
+      </feComponentTransfer>
+      <feBlend in2="SourceGraphic" mode="multiply"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#bg)" filter="url(#paper)" opacity="0.6"/>
+  <rect x="48" y="48" width="1104" height="534" rx="28" fill="none" stroke="#e8bac8" stroke-width="2" opacity="0.85"/>
+  <!-- Five subtle white flowers -->
+  <g fill="#fffcf8" stroke="#e8bac8" stroke-width="1.2" opacity="0.92">
+    <g transform="translate(130, 128) scale(1.25)">
+      <ellipse cx="0" cy="-14" rx="7" ry="12"/>
+      <ellipse cx="13" cy="-4" rx="7" ry="12" transform="rotate(72)"/>
+      <ellipse cx="8" cy="12" rx="7" ry="12" transform="rotate(144)"/>
+      <ellipse cx="-8" cy="12" rx="7" ry="12" transform="rotate(216)"/>
+      <ellipse cx="-13" cy="-4" rx="7" ry="12" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="5" fill="#f3d8a8" stroke="#e2bc84"/>
+    </g>
+    <g transform="translate(1068, 146) scale(1.1) rotate(18)">
+      <ellipse cx="0" cy="-14" rx="7" ry="12"/>
+      <ellipse cx="13" cy="-4" rx="7" ry="12" transform="rotate(72)"/>
+      <ellipse cx="8" cy="12" rx="7" ry="12" transform="rotate(144)"/>
+      <ellipse cx="-8" cy="12" rx="7" ry="12" transform="rotate(216)"/>
+      <ellipse cx="-13" cy="-4" rx="7" ry="12" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="5" fill="#f3d8a8" stroke="#e2bc84"/>
+    </g>
+    <g transform="translate(168, 502) scale(1.0) rotate(-14)">
+      <ellipse cx="0" cy="-14" rx="7" ry="12"/>
+      <ellipse cx="13" cy="-4" rx="7" ry="12" transform="rotate(72)"/>
+      <ellipse cx="8" cy="12" rx="7" ry="12" transform="rotate(144)"/>
+      <ellipse cx="-8" cy="12" rx="7" ry="12" transform="rotate(216)"/>
+      <ellipse cx="-13" cy="-4" rx="7" ry="12" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="5" fill="#f3d8a8" stroke="#e2bc84"/>
+    </g>
+    <g transform="translate(1042, 492) scale(1.2) rotate(12)">
+      <ellipse cx="0" cy="-14" rx="7" ry="12"/>
+      <ellipse cx="13" cy="-4" rx="7" ry="12" transform="rotate(72)"/>
+      <ellipse cx="8" cy="12" rx="7" ry="12" transform="rotate(144)"/>
+      <ellipse cx="-8" cy="12" rx="7" ry="12" transform="rotate(216)"/>
+      <ellipse cx="-13" cy="-4" rx="7" ry="12" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="5" fill="#f3d8a8" stroke="#e2bc84"/>
+    </g>
+    <g transform="translate(600, 108) scale(0.85) rotate(-8)">
+      <ellipse cx="0" cy="-14" rx="7" ry="12"/>
+      <ellipse cx="13" cy="-4" rx="7" ry="12" transform="rotate(72)"/>
+      <ellipse cx="8" cy="12" rx="7" ry="12" transform="rotate(144)"/>
+      <ellipse cx="-8" cy="12" rx="7" ry="12" transform="rotate(216)"/>
+      <ellipse cx="-13" cy="-4" rx="7" ry="12" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="5" fill="#f3d8a8" stroke="#e2bc84"/>
+    </g>
+  </g>
+  <!-- Hand-drawn heart accent -->
+  <path d="M600 228 C590 212 567 214 568 232 C569 248 591 259 600 269 C609 259 631 248 632 232 C633 214 610 212 600 228 Z" fill="#ce829b" opacity="0.5" stroke="#b26080" stroke-width="1.5"/>
+  <!-- Typography -->
+  <text x="600" y="346" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="60" fill="#723a4d" letter-spacing="-0.5">a little corner of calm</text>
+  <line x1="540" y1="382" x2="660" y2="382" stroke="#e8bac8" stroke-width="2" stroke-linecap="round"/>
+  <text x="600" y="428" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" fill="#8f5a6a" letter-spacing="1.4">a note, and a pile of memories</text>
+</svg>
